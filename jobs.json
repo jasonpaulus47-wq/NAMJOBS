@@ -4,7 +4,7 @@
     "company": "Ministry of Labour Namibia",
     "location": "Windhoek",
     "type": "General",
-    "postedDate": "2026-12-02",
+    "postedDate": "2026-12-03",
     "desc": "Official government database connecting Namibian job seekers, artisans, drivers, and graduates with local employers.",
     "contact": "https://nieis.namibiaatwork.gov.na/",
     "id": "job-1"
@@ -14,7 +14,7 @@
     "company": "NamPower (Namibia Power Corporation)",
     "location": "Windhoek",
     "type": "Internship",
-    "postedDate": "2026-12-02",
+    "postedDate": "2026-12-03",
     "desc": "Bursaries, graduate-in-training, and vocational attachment opportunities for NUST, UNAM & VTC students.",
     "contact": "https://www.nampower.com.na/Careers.aspx",
     "id": "job-2"
@@ -24,7 +24,7 @@
     "company": "Telecom Namibia",
     "location": "Walvis Bay",
     "type": "Internship",
-    "postedDate": "2026-12-02",
+    "postedDate": "2026-12-03",
     "desc": "Student attachment and graduate opportunities in telecommunications, networking, and customer operations.",
     "contact": "https://www.telecom.na/careers",
     "id": "job-3"
@@ -34,7 +34,7 @@
     "company": "Rössing Uranium",
     "location": "Swakopmund",
     "type": "Internship",
-    "postedDate": "2026-12-02",
+    "postedDate": "2026-12-03",
     "desc": "Apprenticeships, engineering graduate programmes, and technical roles in the Erongo region.",
     "contact": "https://www.rossing.com/careers.htm",
     "id": "job-4"
@@ -44,7 +44,7 @@
     "company": "Pupkewitz Group Namibia",
     "location": "Oshakati",
     "type": "General",
-    "postedDate": "2026-12-02",
+    "postedDate": "2026-12-03",
     "desc": "Sales assistants, drivers, warehouse packers, and branch administrators across northern Namibia.",
     "contact": "https://www.pupkewitz.com/careers",
     "id": "job-5"
@@ -370,16 +370,6 @@
     "id": "job-37"
   },
   {
-    "title": "Freelance Copywriter (Remote - Namibia Eligible)",
-    "company": "Coalition Technologies",
-    "location": "Remote / Windhoek",
-    "type": "Full-time",
-    "postedDate": "2026-11-02",
-    "desc": "Work from anywhere in Namibia. Category: Writing. Tap 'Apply Here' to apply.",
-    "contact": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-    "id": "job-38"
-  },
-  {
     "title": "Convinced that you are the one, then Follow the link to download the specifics;",
     "company": "Namibia Job Opportunities",
     "location": "Luderitz",
@@ -387,7 +377,7 @@
     "postedDate": "2026-07-03",
     "desc": "Convinced that you are the one, then Follow the link to download the specifics; https://www.luderitz-tc.com/wp-content/uploads/2026/07/Water-Sanitation-Specialist.pdf . The Employment Application Form Link; http://www.luderitz-tc....",
     "contact": "https://www.luderitz-tc.com/wp-content/uploads/2026/07/Water-Sanitation-Specialist.pdf",
-    "id": "job-39"
+    "id": "job-38"
   },
   {
     "title": "PSM Circular No. E of 2026",
@@ -397,7 +387,7 @@
     "postedDate": "2026-07-03",
     "desc": "PSM Circular No. E of 2026",
     "contact": "https://t.me/NamibianJobOpportunities/89197",
-    "id": "job-40"
+    "id": "job-39"
   },
   {
     "title": "Document from Wilbard",
@@ -407,7 +397,7 @@
     "postedDate": "2026-06-27",
     "desc": "Document from Wilbard",
     "contact": "https://t.me/NamibianJobOpportunities/89189",
-    "id": "job-41"
+    "id": "job-40"
   },
   {
     "title": "Hi Mr Willbard am a young 27 years looking for a taxi driver/Yango driver jobs,I hve clean pape...",
@@ -417,7 +407,7 @@
     "postedDate": "2026-06-25",
     "desc": "Hi Mr Willbard am a young 27 years looking for a taxi driver/Yango driver jobs,I hve clean paper and records am willing to start ASAP. Am in Wdhk contact me at 0818826548",
     "contact": "https://t.me/NamibianJobOpportunities/89166",
-    "id": "job-42"
+    "id": "job-41"
   },
   {
     "title": "Good afternoon sir I'm a 21 year old female looking for any kind of job available immediately, ...",
@@ -427,7 +417,7 @@
     "postedDate": "2026-06-25",
     "desc": "Good afternoon sir I'm a 21 year old female looking for any kind of job available immediately, I have no working experience but I'm seeking for any post available , I'm a student at Nust doing a bridging course (non-steam) and a f...",
     "contact": "https://t.me/NamibianJobOpportunities/89167",
-    "id": "job-43"
+    "id": "job-42"
   },
   {
     "title": "I'm looking for an internship in Electrical and electronics engineering course",
@@ -437,7 +427,7 @@
     "postedDate": "2026-06-25",
     "desc": "I'm looking for an internship in Electrical and electronics engineering course",
     "contact": "https://t.me/NamibianJobOpportunities/89168",
-    "id": "job-44"
+    "id": "job-43"
   },
   {
     "title": "Good day? I would like to ask for anyone with Hostel Matron Interview Questions please share on...",
@@ -447,7 +437,7 @@
     "postedDate": "2026-06-25",
     "desc": "Good day? I would like to ask for anyone with Hostel Matron Interview Questions please share on this platform",
     "contact": "https://t.me/NamibianJobOpportunities/89169",
-    "id": "job-45"
+    "id": "job-44"
   },
   {
     "title": "May someone drop an example how new GRN forms are being filled once again",
@@ -457,7 +447,7 @@
     "postedDate": "2026-06-25",
     "desc": "May someone drop an example how new GRN forms are being filled once again",
     "contact": "https://t.me/NamibianJobOpportunities/89170",
-    "id": "job-46"
+    "id": "job-45"
   },
   {
     "title": "Government Employment Form GRN 👆🏾 👆🏾 👆🏾 👆🏾 👆🏾 👆🏾 👆🏾 👆🏾",
@@ -467,7 +457,7 @@
     "postedDate": "2026-06-25",
     "desc": "Government Employment Form GRN 👆🏾 👆🏾 👆🏾 👆🏾 👆🏾 👆🏾 👆🏾 👆🏾",
     "contact": "https://t.me/NamibianJobOpportunities/89175",
-    "id": "job-47"
+    "id": "job-46"
   },
   {
     "title": "𝐇𝐢𝐫𝐢𝐧𝐠 𝐌𝐚𝐜𝐡𝐢𝐧𝐞 𝐈𝐧𝐬𝐩𝐞𝐜𝐭𝐨𝐫𝐬 𝐗𝟑 - 𝐍𝐚𝐦𝐢𝐛𝐢𝐚",
@@ -477,7 +467,7 @@
     "postedDate": "2026-06-22",
     "desc": "𝐇𝐢𝐫𝐢𝐧𝐠 𝐌𝐚𝐜𝐡𝐢𝐧𝐞 𝐈𝐧𝐬𝐩𝐞𝐜𝐭𝐨𝐫𝐬 𝐗𝟑 - 𝐍𝐚𝐦𝐢𝐛𝐢𝐚 We are hiring three 𝐌𝐚𝐜𝐡𝐢𝐧𝐞 𝐈𝐧𝐬𝐩𝐞𝐜𝐭𝐨𝐫𝐬 for - 𝐍𝐚𝐦𝐢𝐛𝐢𝐚, simply go to our platform www.themachinexchange.com , click on 𝐒𝐢𝐠𝐧 𝐈𝐧, then go to 𝐏𝐫𝐨𝐠𝐫𝐚𝐦 𝐏𝐚𝐫𝐭𝐧𝐞𝐫𝐬𝐡𝐢𝐩 - 𝐌𝐚𝐜𝐡𝐢𝐧𝐞 𝐈𝐧𝐬𝐩𝐞𝐜𝐭𝐨𝐫𝐬 𝐚𝐧𝐝 𝐁𝐮𝐬𝐢𝐧𝐞𝐬𝐬 ...",
     "contact": "http://www.themachinexchange.com/",
-    "id": "job-48"
+    "id": "job-47"
   },
   {
     "title": "33 years old looking for a job as bartender, nanny, stock controller, betting ready to start an...",
@@ -487,7 +477,7 @@
     "postedDate": "2026-06-22",
     "desc": "33 years old looking for a job as bartender, nanny, stock controller, betting ready to start anytime I want only in the north My number 0818036906",
     "contact": "https://t.me/NamibianJobOpportunities/89164",
-    "id": "job-49"
+    "id": "job-48"
   },
   {
     "title": "I am currently seeking employment in Walvis Bay and surrounding areas. I am available to start ...",
@@ -497,7 +487,7 @@
     "postedDate": "2026-06-22",
     "desc": "I am currently seeking employment in Walvis Bay and surrounding areas. I am available to start immediately. I have experience in administrative support and management, and I am currently studying towards a qualification in Account...",
     "contact": "https://t.me/NamibianJobOpportunities/89165",
-    "id": "job-50"
+    "id": "job-49"
   },
   {
     "title": "Good morning. I am seeking a provider who offers training or is capable of training an individu...",
@@ -507,7 +497,7 @@
     "postedDate": "2026-06-15",
     "desc": "Good morning. I am seeking a provider who offers training or is capable of training an individual in Housekeeping Management, Laundry Attendant duties, or general cleaning procedures. The desired training duration ranges from days...",
     "contact": "https://t.me/NamibianJobOpportunities/89156",
-    "id": "job-51"
+    "id": "job-50"
   },
   {
     "title": "I'm looking for a job in Oshakati and Ongwediva in guesthouses as a room attendant or in privat...",
@@ -517,7 +507,7 @@
     "postedDate": "2026-06-15",
     "desc": "I'm looking for a job in Oshakati and Ongwediva in guesthouses as a room attendant or in private school as a junior primary teacher. I've experience please I'm ready to start anyday Please contact 0815740458",
     "contact": "https://t.me/NamibianJobOpportunities/89157",
-    "id": "job-52"
+    "id": "job-51"
   },
   {
     "title": "PSMC No D of 2026",
@@ -527,6 +517,6 @@
     "postedDate": "2026-06-15",
     "desc": "PSMC No D of 2026",
     "contact": "https://t.me/NamibianJobOpportunities/89138",
-    "id": "job-53"
+    "id": "job-52"
   }
 ]
